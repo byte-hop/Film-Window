@@ -1,4 +1,4 @@
-影视窗
+ 影视窗
 <img width="1281" height="906" alt="image" src="https://github.com/user-attachments/assets/d41b6433-37db-4652-b894-1831f23dcad4" />
 
 
@@ -320,7 +320,6 @@ src/main/services/proxy.ts 在建窗口之前处理：用 resolveProxy 问出系
 <exe 所在目录>\data\
 
 data/
-  settings.json      应用设置（含语言、皮肤、海报缓存上限）   ← 别外传，里面有 API Key
   sources.json       配置源
   sites.json         站点本地覆盖
   custom-sites.json  手动添加的站点
@@ -335,6 +334,7 @@ data/
   session/           Chromium 缓存（会很大，删掉只影响下次启动稍慢）
 
 如果这个位置建不出来（比如装到了只读目录），会自动退回系统默认的用户目录并在控制台提示。
+
 已知限制
 只支持桌面端能跑的站点类型：苹果 CMS（type 3/4）与网页规则站（type 1）。需要 jar/dex 的 spider（type 0）跑不了，会灰显并写明原因。
 解析接口只做 HTTP 解析（type=1/2），type=0 的浏览器嗅探还没做。
@@ -352,5 +352,4 @@ Windows 上点关闭只会收进托盘，要真退出走托盘菜单「退出影
 配置里那些站点随时可能失效或变更，本项目的维护者不对其可用性、合法性、内容负责。
 请仅将本项目用于学习 Electron / React / TypeScript 的桌面开发，并遵守你所在地区的法律法规。请通过官方渠道观看正版内容。
 因使用本项目产生的任何后果，由使用者自行承担。
-许可
-MIT
+许可 MIT
