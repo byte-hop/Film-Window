@@ -1,5 +1,5 @@
 appId: com.tvbox.desktop
-productName: TVBox Desktop
+productName: 影视窗
 copyright: Copyright © 2025
 
 directories:
@@ -26,7 +26,7 @@ nsis:
   allowToChangeInstallationDirectory: true
   createDesktopShortcut: true
   createStartMenuShortcut: true
-  shortcutName: TVBox Desktop
+  shortcutName: 影视窗
   deleteAppDataOnUninstall: false
 
 # 国内网络下 builder 需要下载 nsis / winCodeSign 等二进制，走镜像

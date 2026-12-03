@@ -1,7 +1,7 @@
 {
   "name": "tvbox-desktop",
-  "version": "0.1.30",
-  "description": "TVBox Desktop - 纯白极简的 Windows 影视聚合客户端",
+  "version": "0.1.32",
+  "description": "影视窗 - 纯白极简的 Windows 影视聚合客户端",
   "main": "./out/main/index.js",
   "license": "MIT",
   "private": true,
@@ -43,5 +43,6 @@
     "electron@44.4.5": true,
     "esbuild@0.25.12": true,
     "esbuild@0.28.2": true
-  }
+  },
+  "author": "影视窗"
 }
